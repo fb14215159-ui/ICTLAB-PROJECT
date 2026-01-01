@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio & Restaurant Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        nav {
+            background: #2c3e50;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 0 1rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            display: block;
+        }
+
+        nav ul li a:hover {
+            background: #34495e;
+            border-radius: 4px;
+        }
+
+        section {
+            min-height: 100vh;
+            padding: 4rem 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: #2c3e50;
+            text-align: center;
+        }
+
+        /* Portfolio Section */
+        #portfolio {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        #portfolio h1, #portfolio h2 {
+            color: white;
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: white;
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: #667eea;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .skill-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* Menu Sections */
+        .menu-section {
+            background: #f8f9fa;
+        }
+
+        .menu-section:nth-child(even) {
+            background: white;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .menu-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .menu-section:nth-child(even) .menu-item {
+            background: #f8f9fa;
+        }
+
+        .menu-item h3 {
+            color: #e74c3c;
+            margin-bottom: 0.5rem;
+        }
+
+        .price {
+            color: #27ae60;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin: 0.5rem 0;
+        }
+
+        .description {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#appetizers">Appetizers</a></li>
+            <li><a href="#main-course">Main Course</a></li>
+            <li><a href="#desserts">Desserts</a></li>
+            <li><a href="#beverages">Beverages</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page 1: Portfolio -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="profile">
+                <div class="profile-img">👤</div>
+                <h1>M FAIZAN</h1>
+                <p>Web Developer & Restaurant Owner</p>
+            </div>
+            
+            <h2>About Me</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">
+                Welcome to my portfolio! I am a passionate web developer with 5 years of experience 
+                in creating beautiful and functional websites. I also own and operate a fine dining 
+                restaurant where culinary art meets exceptional service.
+            </p>
+
+            <h2>My Skills</h2>
+            <div class="skills">
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, JavaScript,MS EXCEL AND ACCESS</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Design</h3>
+                    <p>UI/UX, Responsive Design</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Culinary Arts</h3>
+                    <p>Fine Dining, Menu Planning</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Management</h3>
+                    <p>Restaurant Operations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 2: Appetizers -->
+    <section id="appetizers" class="menu-section">
+        <div class="container">
+            <h2>🍽 Appetizers</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Bruschetta</h3>
+                    <p class="price">$8.99</p>
+                    <p class="description">Toasted bread topped with fresh tomatoes, basil, and garlic</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Stuffed Mushrooms</h3>
+                    <p class="price">$9.99</p>
+                    <p class="description">Button mushrooms filled with cheese and herbs</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Caesar Salad</h3>
+                    <p class="price">$7.99</p>
+                    <p class="description">Fresh romaine lettuce with Caesar dressing and croutons</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Garlic Bread</h3>
+                    <p class="price">$5.99</p>
+                    <p class="description">Crispy bread with butter and roasted garlic</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 3: Main Course -->
+    <section id="main-course" class="menu-section">
+        <div class="container">
+            <h2>🍖 Main Course</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Grilled Salmon</h3>
+                    <p class="price">$22.99</p>
+                    <p class="description">Fresh Atlantic salmon with lemon butter sauce and vegetables</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Ribeye Steak</h3>
+                    <p class="price">$28.99</p>
+                    <p class="description">12oz premium beef with mashed potatoes and asparagus</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Chicken Alfredo</h3>
+                    <p class="price">$16.99</p>
+                    <p class="description">Grilled chicken breast over fettuccine with creamy Alfredo sauce</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Vegetable Lasagna</h3>
+                    <p class="price">$14.99</p>
+                    <p class="description">Layers of pasta with mixed vegetables and cheese</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 4: Desserts -->
+    <section id="desserts" class="menu-section">
+        <div class="container">
+            <h2>🍰 Desserts</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Tiramisu</h3>
+                    <p class="price">$7.99</p>
+                    <p class="description">Classic Italian dessert with coffee and mascarpone</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Chocolate Lava Cake</h3>
+                    <p class="price">$8.99</p>
+                    <p class="description">Warm chocolate cake with molten center and vanilla ice cream</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Cheesecake</h3>
+                    <p class="price">$6.99</p>
+                    <p class="description">New York style cheesecake with berry compote</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Ice Cream Sundae</h3>
+                    <p class="price">$5.99</p>
+                    <p class="description">Three scoops with toppings and whipped cream</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 5: Beverages -->
+    <section id="beverages" class="menu-section">
+        <div class="container">
+            <h2>🥤 Beverages</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Fresh Orange Juice</h3>
+                    <p class="price">$4.99</p>
+                    <p class="description">Freshly squeezed oranges</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Iced Coffee</h3>
+                    <p class="price">$3.99</p>
+                    <p class="description">Cold brew coffee with ice</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Sparkling Water</h3>
+                    <p class="price">$2.99</p>
+                    <p class="description">Refreshing carbonated water with lemon</p>
+                </div>
+                <div class="menu-item">
+                    <h3>House Wine</h3>
+                    <p class="price">$6.99</p>
+                    <p class="description">Red or white wine selection</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 John Doe Portfolio & Restaurant. All rights reserved.</p>
+    </footer>
+</body>
+</html>
